@@ -1,7 +1,7 @@
 {
   "version": 1,
   "portal": 7,
-  "updated": "2026-12-31T10:27:47.456Z",
+  "updated": "2026-12-31T15:35:17.469Z",
   "subjects": [
     {
       "id": "physics",
@@ -9,6 +9,13 @@
       "lang": "el",
       "count": 31,
       "updated": "2026-12-31T10:27:47.456Z"
+    },
+    {
+      "id": "chemistry",
+      "name": "Χημεία",
+      "lang": "el",
+      "count": 2,
+      "updated": "2026-12-31T15:35:17.469Z"
     }
   ]
 }

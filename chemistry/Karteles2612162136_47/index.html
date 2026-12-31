@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Διαλύματα: πού πήγε η ζάχαρη;</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Διαλύματα: πού πήγε η ζάχαρη;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162136_47-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Ρίχνουμε ένα κουταλάκι ζάχαρη στο νερό και ένα στο λάδι. Ανακατεύουμε.
+</div>
+
+<aside class="notes"><p>Δείξε τα δύο ποτήρια πριν ρίξεις τη ζάχαρη. Οι μαθητές γράφουν την πρόβλεψή τους στην επόμενη καρτέλα.</p>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι προβλέπεις;
+
+- **Α:** Η ζάχαρη «χάνεται» και στα δύο ποτήρια.
+- **Β:** Χάνεται μόνο στο νερό.
+- **Γ:** Χάνεται μόνο στο λάδι.
+</div>
+
+<aside class="notes"><p>Ψηφοφορία με τα χέρια. Γράψε στον πίνακα πόσοι διάλεξαν κάθε απάντηση. Σωστή: Β.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση: Β
+
+Η ζάχαρη «χάνεται» μόνο στο νερό: **διαλύεται**.
+
+Στο λάδι μένει στον πάτο: **δεν διαλύεται**.
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι είδαμε
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162136_47-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Στο νερό η ζάχαρη δεν φαίνεται, αλλά το νερό είναι **γλυκό**. Στο λάδι μένει στον πάτο.
+
+> «Η ζάχαρη έλιωσε» $\\rightarrow$ **ΟΧΙ**. Δεν τη ζεστάναμε: **διαλύθηκε** στο νερό.
+</div>
+
+<aside class="notes"><p>Ερώτηση προβληματισμού: «Η ζάχαρη χάθηκε; Πού πήγε;» Κράτα τις απαντήσεις στον πίνακα· επιστρέφουμε σε αυτές.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι είναι το διάλυμα
+
+Η ζάχαρη και το νερό σχημάτισαν ένα **ομογενές μείγμα**: έχει παντού τις ίδιες ιδιότητες, είναι παντού το ίδιο γλυκό.
+
+> [!important] Διάλυμα
+> Τα ομογενή μείγματα ονομάζονται **διαλύματα**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Διαλύτης και διαλυμένη ουσία
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162136_47-3.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+**Διαλύτης:** έχει την ίδια φυσική κατάσταση με το διάλυμα· στα υγρά είναι συνήθως το περισσότερο.
+
+**Διαλυμένη ουσία:** μία ή περισσότερες ουσίες που διαλύονται.
+</div>
+
+<aside class="notes"><p>Εφάρμοσε αμέσως: ζαχαρόνερο, αλατόνερο. Το κριτήριο δεν είναι ποιο ρίξαμε πρώτο.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Υδατικά διαλύματα
+
+Όταν ο διαλύτης είναι το **νερό**, το διάλυμα λέγεται **υδατικό**.
+
+- θαλασσινό νερό, νερό της βρύσης
+- κρασί, ιδρώτας, δάκρυα
+
+> Το νερό διαλύει πάρα πολλές ουσίες και είναι φτηνό: ο **«παγκόσμιος διαλύτης»**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πόσο αλάτι χωράει;
+
+Ρίχνουμε κουταλάκια αλάτι σε 50 mL νερό και μετράμε.
+
+> [!important] Όριο
+> Σε ορισμένη ποσότητα διαλύτη διαλύεται μέχρι μια **μέγιστη ποσότητα** ουσίας. Εξαρτάται από τον διαλύτη, την ουσία, τη θερμοκρασία.
+</div>
+
+<aside class="notes"><p>Επίδειξη Μέρος Β. Η ανάδευση κάνει τη διάλυση πιο γρήγορη, όχι μεγαλύτερη.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το νερό δεν διαλύει τα πάντα
+
+Ο ανεξίτηλος μαρκαδόρος δεν σβήνει με νερό· σβήνει με **οινόπνευμα**.
+
+- βενζίνη για λεκέδες, ασετόν για βερνίκι
+- πετρέλαιο για την πίσσα
+
+> ⚠️ Είναι επιβλαβείς: προσοχή στη χρήση τους (Πράσινη Χημεία).
+</div>
+
+<aside class="notes"><p>Επίδειξη Μέρος Γ. Κανένα σπίρτο ή φλόγα κοντά στο οινόπνευμα.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Υγρά, αέρια, στερεά διαλύματα
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162136_47-4.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+- **Υγρό:** αλατόνερο
+- **Αέριο:** ο αέρας (άζωτο, οξυγόνο κ.ά.)
+- **Στερεό:** τα κράματα των κερμάτων
+</div>
+
+<aside class="notes"><p>Οι όροι διαλύτης και διαλυμένη ουσία χρησιμοποιούνται συνήθως στα υγρά διαλύματα. Εδώ προβάλλεται και ο εννοιολογικός χάρτης.</p>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ποιος είναι ο διαλύτης;
+
+| Διάλυμα | Διαλύτης | Διαλυμένη ουσία |
+| :--- | :--- | :--- |
+| Νερό-ζάχαρη | ; | ; |
+| Λίπος-βενζίνη | ; | ; |
+| Πίσσα-πετρέλαιο | ; | ; |
+</div>
+
+<aside class="notes"><p>Βιβλίο σελ. 34, ερώτηση 2, λυμένη στην τάξη. Απαντήσεις: νερό / ζάχαρη· βενζίνη / λίπος· πετρέλαιο / πίσσα. Οι μαθητές προβλέπουν πρώτα προφορικά.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απαντήσεις
+
+| Διάλυμα | Διαλύτης | Διαλυμένη ουσία |
+| :--- | :--- | :--- |
+| Νερό-ζάχαρη | νερό | ζάχαρη |
+| Λίπος-βενζίνη | βενζίνη | λίπος |
+| Πίσσα-πετρέλαιο | πετρέλαιο | πίσσα |
+
+> Διαλύτης: το υγρό που υπάρχει σε **μεγαλύτερη αναλογία**.
+</div></script></section></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Διάλυμα ή όχι;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162136_47-6.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Σήκωσε χέρι και απάντησε με **ΝΑΙ** ή **ΟΧΙ** για κάθε υλικό.
+
+> «Το γάλα είναι διάλυμα» $\\rightarrow$ **ΟΧΙ**. Είναι γαλάκτωμα: στο μικροσκόπιο είναι ετερογενές.
+</div>
+
+<aside class="notes"><p>ΝΑΙ: αναψυκτικό, ξύδι, κέρμα, αέρας, θαλασσινό νερό. ΟΧΙ: γάλα, μαγιονέζα, αφρός. Για κάθε ΝΑΙ ρώτα ποιος είναι ο διαλύτης.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απαντήσεις
+
+- **ΝΑΙ:** αναψυκτικό, ξύδι, κέρμα (κράμα)
+- **ΟΧΙ:** γάλα, μαγιονέζα (γαλακτώματα), αφρός ξυρίσματος
+
+> Στο αναψυκτικό και στο ξύδι διαλύτης είναι το **νερό**.
+</div></script></section></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Σιωπηλή πρόκληση
+
+Σε ένα αναψυκτικό ποιος είναι ο διαλύτης και ποιες οι διαλυμένες ουσίες;
+
+Γιατί βγάζει φυσαλίδες όταν το ανοίγουμε, και γιατί ξεθυμαίνει πιο γρήγορα όταν είναι ζεστό;
+</div>
+
+<aside class="notes"><p>Διαλύτης το νερό· διαλυμένες ζάχαρη, αρώματα και διοξείδιο του άνθρακα (αέριο). Η μέγιστη ποσότητα εξαρτάται από τις συνθήκες: όταν ανοίγει πέφτει η πίεση και φεύγει αέριο· στη ζέστη διαλύεται λιγότερο αέριο.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η λύση της πρόκλησης
+
+- **Διαλύτης:** το νερό· **διαλυμένες:** ζάχαρη, αρώματα, διοξείδιο του άνθρακα (αέριο)
+- **Φυσαλίδες:** όταν το ανοίγουμε πέφτει η πίεση και φεύγει μέρος του αερίου
+- **Ζέστη:** διαλύεται λιγότερο αέριο, γι' αυτό ξεθυμαίνει πιο γρήγορα
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/chemistry/Karteles2612162136_47/quiz/Kouiz2612162136_44.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#chemistry" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>

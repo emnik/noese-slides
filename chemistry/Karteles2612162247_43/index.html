@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Μείγματα: τι έχει μέσα το νερό της βρύσης;</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μείγματα: τι έχει μέσα το νερό της βρύσης;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162247_43-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Βράζουμε ένα ποτήρι νερό βρύσης και ένα ποτήρι νερό βροχής μέχρι να εξαερωθούν.
+</div>
+
+<aside class="notes"><p>Δείξε την εικόνα και πες ότι θα συγκρίνουμε δύο νερά που φαίνονται ίδια. Οι μαθητές γράφουν την πρόβλεψή τους στην επόμενη καρτέλα.</p>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι προβλέπεις;
+
+- **Α:** Δεν μένει τίποτα σε κανένα από τα δύο.
+- **Β:** Μένει κάτι μόνο από το νερό της βρύσης.
+- **Γ:** Μένει κάτι και από τα δύο.
+</div>
+
+<aside class="notes"><p>Ψηφοφορία με τα χέρια. Γράψε στον πίνακα πόσοι διάλεξαν κάθε απάντηση. Σωστή: Β.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση
+
+**Β:** Μένει κάτι μόνο από το νερό της βρύσης.
+
+Στο νερό της βρύσης μένουν άλατα. Στο νερό της βροχής δεν μένει τίποτα.
+</div></script></section></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι παρατηρούμε;
+
+Στο νερό της βρύσης μένουν **άλατα** στον πάτο και στα τοιχώματα. Στο νερό της βροχής δεν μένει τίποτα.
+
+> [!question] Πώς το καταλάβαμε;
+> Τα άλατα δεν φαίνονταν μέσα στο νερό.
+</div>
+
+<aside class="notes"><p>Πάρε τις απαντήσεις των μαθητών. Συμπέρασμα: το νερό της βρύσης δεν είναι μόνο νερό. Περιέχει και άλατα που δεν φαίνονται.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση
+
+Όταν το νερό εξατμίστηκε, τα άλατα έμειναν στον πάτο.
+
+Άρα το νερό της βρύσης δεν είναι μόνο νερό: είναι **μείγμα**.
+</div></script></section></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Έξι ποτήρια, έξι υλικά
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162247_43-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Σε ποια ποτήρια βλέπεις τα συστατικά;
+</div>
+
+<aside class="notes"><p>Οι μαθητές γράφουν σε δύο στήλες: «Βλέπω τα συστατικά» και «Δεν βλέπω τα συστατικά». Άμμος και λάδι στην πρώτη στήλη. Μην διορθώσεις ακόμη τις απαντήσεις.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση
+
+- **Τα βλέπουμε:** άμμος (στον πάτο) και λάδι (επιπλέει).
+- **Δεν τα βλέπουμε:** ζάχαρη, αλάτι, ξύδι, μελάνι.
+
+Και στα έξι ποτήρια έχουμε μείγμα.
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι είναι μείγμα;
+
+> [!important] Μείγμα
+> Κάθε σύστημα που προκύπτει από την ανάμειξη δύο ή περισσότερων ουσιών.
+
+Και τα έξι ποτήρια είναι μείγματα, όπως το φαγητό, το γάλα και το χαρτί.
+</div>
+
+<aside class="notes"><p>Τα έξι ποτήρια έχουν νερό και μία ακόμη ουσία: άρα είναι μείγματα, ακόμη και αν δεν φαίνονται τα συστατικά.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ετερογενή μείγματα
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162247_43-3.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Τα συστατικά τους **διακρίνονται**: βότσαλα στο νερό, λάδι στο νερό.
+</div>
+
+<aside class="notes"><p>Δείξε ότι τα συστατικά ξεχωρίζουν. Αυτά ονομάζονται ετερογενή μείγματα.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ομογενή μείγματα
+
+> [!important] Ομογενή μείγματα
+> Τα συστατικά δεν διακρίνονται με γυμνό μάτι ούτε με κοινό μικροσκόπιο.
+
+- Παραδείγματα: ζαχαρόνερο, αλατόνερο, κρασί.
+- Ονομάζονται και **διαλύματα**.
+</div>
+
+<aside class="notes"><p>Ο όρος «διάλυμα» εδώ είναι μόνο το όνομα των ομογενών μειγμάτων. Διαλύτης και διαλυμένη ουσία έρχονται την επόμενη ώρα.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ιδιότητα 1: διάφορες αναλογίες
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162247_43-4.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Ίδια συστατικά, **διαφορετική αναλογία**: οινόπνευμα 95% και 70%, γλυκός και μέτριος καφές.
+</div>
+
+<aside class="notes"><p>Δείξε τα τρία ποτήρια με χρώμα (Οδηγίες πειράματος, Μέρος Β). Ίδια συστατικά, διαφορετικό αποτέλεσμα.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ιδιότητα 2: κρατούν τις ιδιότητές τους
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612162247_43-5.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Στο μείγμα διακρίνουμε και τα δύο συστατικά από το **χρώμα** τους.
+</div>
+
+<aside class="notes"><p>Επίδειξη (Οδηγίες πειράματος, Μέρος Γ). Προαιρετικά: μαντίλι αναστενάρης. Το οινόπνευμα καίγεται, το νερό όχι: κάθε συστατικό κρατά τις ιδιότητές του.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Δύο παρανοήσεις
+
+- «Αν δεν βλέπω το συστατικό, δεν υπάρχει.» **ΟΧΙ**: το αλάτι στο αλατόνερο υπάρχει, απλώς δεν φαίνεται.
+- «Ό,τι έχει χρώμα είναι ετερογενές.» **ΟΧΙ**: το μελάνι στο νερό είναι ομογενές.
+</div>
+
+<aside class="notes"><p>Το κριτήριο είναι μόνο αν διακρίνονται τα συστατικά, όχι το χρώμα ή η διαφάνεια.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Συνοψίζοντας
+
+Μείγμα: ανάμειξη δύο ή περισσότερων ουσιών.
+
+- **Ετερογενές:** διακρίνονται τα συστατικά.
+- **Ομογενές (διάλυμα):** δεν διακρίνονται.
+
+Ιδιότητες: διάφορες αναλογίες, τα συστατικά κρατούν τις ιδιότητές τους.
+</div>
+
+<aside class="notes"><p>Προβολή του εννοιολογικού χάρτη «Μείγματα» (Χάρτης2612162247_46.canvas) και σύντομη επανάληψη. Επιστροφή στην ερώτηση εναύσματος.</p>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Στάση για εμπέδωση: Ομογενές ή Ετερογενές;
+
+- Σούπα, φυσικός χυμός πορτοκαλιού
+- Κρασί, αέρας που αναπνέουμε
+- Καθαριστικό πιάτων
+</div>
+
+<aside class="notes"><p>Λυμένο παράδειγμα στην τάξη (ερώτηση 2, σελ. 32). Ζήτα να αιτιολογήσουν: «τι βλέπεις;». Λύση στον Οδηγό εκπαιδευτικού.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση
+
+- **Ετερογενή (Ε):** σούπα, φυσικός χυμός πορτοκαλιού (με πούλπα).
+- **Ομογενή (Ο):** κρασί, αέρας, καθαριστικό πιάτων.
+
+Κριτήριο: διακρίνονται τα συστατικά;
+</div></script></section></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Χημεία παντού: Ομογενές ή Ετερογενές;
+
+θαλασσινό νερό, νερό με βότσαλα, αέρας, νερό με λάδι, ζαχαρόνερο, σαλάτα.
+
+Το μέλι, το λάδι και ο καφές είναι μείγματα. Στον καφέ έχουν βρεθεί 655 συστατικά.
+</div>
+
+<aside class="notes"><p>Κάθε μαθητής απαντάει και λέει τι τον έκανε να αποφασίσει. Σωστά: Ο, Ε, Ο, Ε, Ο, Ε.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση
+
+- **Ομογενή (Ο):** θαλασσινό νερό, αέρας, ζαχαρόνερο.
+- **Ετερογενή (Ε):** νερό με βότσαλα, νερό με λάδι, σαλάτα.
+</div></script></section></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Σιωπηλή πρόκληση
+
+Το γάλα με γυμνό μάτι φαίνεται ομογενές. Στο μικροσκόπιο φαίνονται σταγόνες λίπους.
+
+> [!question] Σε ποια κατηγορία ανήκει και γιατί;
+</div>
+
+<aside class="notes"><p>Για προχωρημένους, γραπτά και χωρίς συζήτηση. Αναμενόμενη απάντηση: ετερογενές, γιατί στο κοινό μικροσκόπιο διακρίνονται τα συστατικά του (Οδηγός εκπαιδευτικού).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Απάντηση
+
+Το γάλα είναι **ετερογενές**.
+
+Στο κοινό μικροσκόπιο διακρίνονται τα συστατικά του (σταγόνες λίπους), ακόμη κι αν με γυμνό μάτι φαίνεται ομογενές.
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας δούμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/chemistry/Karteles2612162247_43/quiz/Kouiz2612162247_44.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#chemistry" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>
