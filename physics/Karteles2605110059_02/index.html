@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Μορφές, Διατήρηση και Απόδοση Ενέργειας</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το Παράδοξο του Φρεναρίσματος
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-1.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+* Ένα αυτοκίνητο τρέχει με 100 km/h και φρενάρει απότομα.
+* Σε λίγα δευτερόλεπτα, η ταχύτητά του μηδενίζεται.
+
+> [!question]
+> Πού πήγε η τεράστια κινητική του ενέργεια;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Ενέργεια στη Φύση
+
+* Η ενέργεια είναι η αιτία κάθε μεταβολής.
+* Δεν τη βλέπουμε απευθείας, αλλά βλέπουμε τα αποτελέσματά της.
+
+> [!question]
+> Μπορούμε να τη δημιουργήσουμε από το μηδέν;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μορφές Ενέργειας
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-2.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+* **Κινητική & Δυναμική:** Μηχανική ενέργεια.
+* **Χημική:** Αποθηκευμένη σε τροφές και καύσιμα.
+* **Θερμική:** Σχετίζεται με τη θερμοκρασία.
+* **Ηλεκτρική & Φωτεινή:** Μεταφέρεται από το ρεύμα και το φως.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Χημική Ενέργεια
+
+* Είναι η ενέργεια που κρατά ενωμένα τα άτομα στα μόρια.
+* Την παίρνουμε από τις **τροφές** (π.χ. γλυκόζη).
+* Την απελευθερώνουμε από τα **καύσιμα** (πετρέλαιο, βενζίνη) μέσω της καύσης.
+</div></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ενέργεια και Αθλητισμός
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-3.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+* Ο αθλητής μεταφέρει χημική ενέργεια από τους μυς του.
+* Στο κοντάρι: Μετατρέπεται σε ελαστική δυναμική.
+
+> [!question]
+> Μπορείτε να σκεφτείτε τις ενεργειακές μετατροπές που συμβαίνουν καθώς ένας ποδοσφαιριστής κλωτσάει την μπάλα;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ενεργειακό πάρκο - πατινάζ
+
+<iframe src="https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_el.html" style="width: 100%; height: 900px;" frameborder=0>
+</iframe>
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μετατροπές στο Αυτοκίνητο
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-4.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+1. **Χημική** ενέργεια καυσίμου.
+2. Μετατρέπεται σε **Θερμική** (καύση).
+3. Τελικά σε **Κινητική** (κίνηση οχήματος).
+
+> [!attention]
+> **Προσοχή:** Μεγάλο μέρος γίνεται θερμότητα που χάνεται στο περιβάλλον!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το Μυστικό των Φρένων
+
+* Κατά το φρενάρισμα, εμφανίζονται τεράστιες **τριβές** στα φρένα και τα ελαστικά.
+* Το έργο της τριβής μετατρέπει την κινητική ενέργεια σε **θερμική**.
+* Η ενέργεια δεν χάθηκε: τα φρένα και ο αέρας "ζεστάθηκαν" υπερβολικά!
+</div></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ηλεκτρική Ενέργεια
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-5.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+* Στα εργοστάσια: Χημική $\\rightarrow$ Θερμική $\\rightarrow$ Ηλεκτρική.
+* Στις συσκευές μας:
+    * Λαμπτήρας: Ηλεκτρική $\\rightarrow$ Φωτεινή + Θερμική.
+    * Κινητήρας: Ηλεκτρική $\\rightarrow$ Κινητική.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ενέργεια: Μορφές & Μετατροπές
+
+<iframe src="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_el.html" style="width: 100%; height: 900px;" frameborder=0>
+</iframe>
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Αρχή Διατήρησης της Ενέργειας
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-6.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+> [!important] Η ενέργεια ποτέ δεν παράγεται από το μηδέν και ποτέ δεν εξαφανίζεται.
+
+* Μπορεί μόνο να **μετατρέπεται** ή να **μεταφέρεται**.
+* Η συνολική ποσότητα ενέργειας στο σύμπαν παραμένει **σταθερή**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ενεργειακή Απόδοση
+
+* Κάθε μηχανή μετατρέπει ενέργεια, αλλά **δεν** είναι τέλεια.
+
+* Η ενέργεια που παίρνουμε χωρίζεται σε:
+  1. **Ωφέλιμη:** Αυτή που χρειαζόμαστε (π.χ. φως, κίνηση).
+  2. **Απώλειες:** Αυτή που χάνεται συνήθως ως θερμότητα.
+
+**Προσφερόμενη** = Ωφέλιμη + Απώλειες.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Υπολογισμός Απόδοσης Μηχανής
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2605110059_02-7.png" alt="" style="width: 1000px; object-fit: fill">
+
+
+* Η **Απόδοση ($n$)** είναι το ποσοστό της ενέργειας που αξιοποιείται:
+$$n = \\frac{E\_{\\text{ωφέλιμη}}}{E\_{\\text{προσφερόμενη}}}$$
+* Π.χ. ένας παλιός λαμπτήρας πυράκτωσης έχει απόδοση μόλις **5%**. Το υπόλοιπο **95%** είναι θερμότητα (απώλειες)!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Γιατί αλλάζουμε τις λάμπες μας;
+
+* Συμβατικά αυτοκίνητα: Απόδοση περίπου **30%**.
+* Λαμπτήρας πυράκτωσης: Απόδοση **5%**.
+* Λαμπτήρας φθορισμού / LED: Απόδοση **>20% και > 80% αντίστοιχα**.
+
+> [!important] Επιλέγουμε συσκευές με μεγαλύτερη απόδοση για **εξοικονόμηση ενέργειας** (παίρνουμε το ίδιο αποτέλεσμα με λιγότερη προσφερόμενη ενέργεια).
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Συμπέρασμα
+
+* Η ενέργεια είναι το "νόμισμα" της φύσης.
+* Αλλάζει πρόσωπα (μορφές) αλλά η αξία της μένει ίδια.
+* Η διατήρηση της ενέργειας είναι ο θεμέλιος λίθος της Φυσικής.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ! 
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/physics/Karteles2605110059_02/quiz/Kouiz2605110208_19.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#physics" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>

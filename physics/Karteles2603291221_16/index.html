@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>5.2 Δυναμική - Κινητική Ενέργεια</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## 5.2 Δυναμική & Κινητική Ενέργεια
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η "Κρυμμένη" Ενέργεια του Τραμπολίνο
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-1.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Στο κατώτερο σημείο, ο αθλητής σταματά στιγμιαία ($u = 0$).
+
+- &shy;<!-- .element: class="fragment" data-fragment-index="1" -->Έχει εξαφανιστεί η ενέργεια από την πτώση του;
+- &shy;<!-- .element: class="fragment" data-fragment-index="2" -->Πού "κρύβεται" αυτή τη στιγμή και τι θα προκαλέσει αμέσως μετά;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Δυναμική Ενέργεια
+
+Είναι η ενέργεια που έχει ένα σώμα **λόγω της θέσης ή της κατάστασής του** (π.χ ελαστική παραμόρφωση).
+
+> [!quote]
+> Η δυναμική ενέργεια είναι «αποθηκευμένη» ικανότητα για παραγωγή έργου.
+
+Πως όμως το σώμα βρέθηκε στη συγκεκριμένη **θέση** ή απέκτησε τη συγκεκριμένη **ελαστική παραμόρφωση**;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ελαστική Δυναμική Ενέργεια
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-2.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Κάθε σώμα που έχει υποστεί **ελαστική παραμόρφωση** έχει δυναμική ενέργεια.
+Όπως μια τεντωμένη χορδή, ένα ελατήριο, ένα λυγισμένο κοντάρι, ένα τραμπολίνο ή μια σφεντόνα.
+
+> [!info] Η δυναμική ενέργεια καθενός από τα σώματα αυτά **ισούται με το έργο της δύναμης** που τους ασκήθηκε για να τα παραμορφώσει.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Βαρυτική Δυναμική Ενέργεια #1
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-3.png" alt="" style="width: 900px; object-fit: fill">
+
+
+> [!info] Η βαρυτική δυναμική ενέργεια ενός σώματος **ισούται με το έργο της δύναμης που του ασκήθηκε για να το ανεβάσει σε κάποιο ύψος με σταθερή ταχύτητα.** 
+
+Σταθερή ταχύτητα: $F\_{o\\lambda}=0 \\Rightarrow F=w$
+άρα:
+$$U\_{\\text{βαρ}}=W\_{F}=F \\cdot \\Delta x = w \\cdot h$$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Βαρυτική Δυναμική Ενέργεια #2
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-4.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Η δυναμική ενέργεια βαρύτητας μπορεί πάντα να υπολογίζεται από τον τύπο: 
+$$ U\_{\\text{βαρ}} = w \\cdot h = m \\cdot g \\cdot h $$
+Εξαρτάται από το βάρος του σώματος (μάζα και επιτάχυνση βαρύτητας) και από το **ύψος μετρούμενο από το επίπεδο αναφοράς**!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το Επίπεδο Αναφοράς
+
+Το ύψος $h$ μετριέται από μια οριζόντια επιφάνεια που ορίζουμε εμείς ($U=0$).
+
+Η τιμή της δυναμικής ενέργειας εξαρτάται από το πού βρίσκεται το «μηδέν» μας.
+Συνήθως επιλέγουμε το έδαφος ή το δάπεδο.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Διαδρομή δεν μετράει!
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-5.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Η δυναμική ενέργεια εξαρτάται μόνο από το τελικό ύψος ($h$).
+**Δεν έχει σημασία αν το σώμα ανέβηκε κατακόρυφα, από κεκλιμένο επίπεδο ή από σκάλα.**
+
+Και στις 3 περιπτώσεις:
+$$ U\_{\\text{βαρ}} = w \\cdot h = m \\cdot g \\cdot h $$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Από το ηλεκτρόνιο μέχρι τους πλανήτες...
+
+Η δυναμική ενέργεια όμως βρίσκεται παντού γύρω μας! Από το μικρόκοσμο μέχρι το μακρόκοσμο! 
+
+- Ένας πλανήτης που περιφέρεται γύρω από τον ήλιο έχει **βαρυτική δυναμική ενέργεια** λόγω της βαρυτικής ελκτικής δύναμης που ασκεί ο ήλιος στον πλανήτη. 
+- Ένα ηλεκτρόνιο που περιφέρεται γύρω από τον πυρήνα ενός ατόμου έχει **ηλεκτρική δυναμική ενέργεια** λόγω της ελκτικής ηλεκτρικής δύναμης που του ασκεί ο πυρήνας.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Κινητική Ενέργεια
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-6.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Κάθε σώμα το οποίο κινείται έχει ενέργεια λόγω της κίνησής του.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πώς υπολογίζεται; (1ος τρόπος)
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-7.png" alt="" style="width: 900px; object-fit: fill">
+
+
+> [!important] Από την Ηρεμία στην Κίνηση
+> Κάθε σώμα αποκτά κινητική ενέργεια μέσω του έργου που παράγεται από τη δράση της συνισταμένης δύναμης που το θέτει σε κίνηση από την ηρεμία.
+
+$$ E\_{K}=W\_{F}=F \\cdot \\Delta x $$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πώς υπολογίζεται; (2ος τρόπος)
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-8.png" alt="" style="width: 900px; object-fit: fill">
+
+
+> [!important] Από την Κίνηση στην Ηρεμία
+> Κάθε σώμα έχει κινητική ενέργεια ίση με την απόλυτη τιμή του έργου της συνισταμένης δύναμης που απαιτείται για να το ακινητοποιήσει.
+
+$$ E\_{K}=|W\_{T}|=T \\cdot \\Delta x $$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πώς υπολογίζεται; (3ος τρόπος) - Ο Μαθηματικού Τύπος
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-9.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Η κινητική ενέργεια εξαρτάται από τη μάζα ($m$) και την ταχύτητα ($u$).
+$$E\_k = \\frac{1}{2} m \\cdot u^2$$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Σχέση με τη Μάζα
+
+Όταν η **ταχύτητα** είναι **σταθερή**, η **ενέργεια** είναι **ανάλογη της μάζας.**
+
+Ένα φορτηγό έχει μεγαλύτερη κινητική ενέργεια από ένα αυτοκίνητο.
+Αρκεί να κινούνται με την ίδια ταχύτητα.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Σχέση με την Ταχύτητα
+
+Η κινητική ενέργεια είναι ανάλογη με το **τετράγωνο** της ταχύτητας.
+
+> [!warning]
+> Με διπλάσια ταχύτητα, η κινητική ενέργεια **τετραπλασιάζεται**!
+
+Για $\\upsilon' = 2\\upsilon$:
+$$ E\_{K}'=\\frac{1}{2}\\cdot m \\cdot \\upsilon'^2=  \\frac{1}{2} \\cdot m \\cdot (2\\upsilon)^2 = 4 \\cdot \\frac{1}{2} \\cdot m \\cdot \\upsilon^2 = 4 \\cdot E\_{K} $$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Οδική Ασφάλεια
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603291221_16-10.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Γιατί το φρενάρισμα είναι επικίνδυνο στις μεγάλες ταχύτητες;
+Διπλάσια ταχύτητα σημαίνει τετραπλάσια απόσταση μέχρι το σταμάτημα.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ! 
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/physics/Karteles2603291221_16/quiz/Kouiz2610020205_31.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#physics" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>

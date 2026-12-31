@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "portal": 7,
+  "updated": "2026-12-31T10:27:47.456Z",
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Φυσική",
+      "lang": "el",
+      "count": 31,
+      "updated": "2026-12-31T10:27:47.456Z"
+    }
+  ]
+}

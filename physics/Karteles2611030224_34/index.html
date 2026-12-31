@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Πόσο γρήγορα; Η έννοια της ταχύτητας</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πόσο γρήγορα; Η έννοια της ταχύτητας
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611030224_34-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Αθήνα 2004, $200\\text{ m}$: ο νικητής τερμάτισε σε $20{,}09\\text{ s}$, ο δεύτερος σε $20{,}14\\text{ s}$.
+
+> [!question]
+> Πώς ξέρουμε ποιος ήταν **ταχύτερος**;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Και τώρα... ίδιος χρόνος!
+
+Δύο αυτοκίνητα ταξιδεύουν για $1\\text{ h}$. Το Α διανύει $80\\text{ km}$, το Β διανύει $100\\text{ km}$.
+
+> [!question]
+> Ποιο είναι ταχύτερο; Ποια **δύο μεγέθη** συγκρίναμε και στις δύο περιπτώσεις;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η ταχύτητα «δένει» δύο μεγέθη
+
+- **Ίδια διαδρομή:** ταχύτερος όποιος χρειάζεται **λιγότερο χρόνο**.
+- **Ίδιος χρόνος:** ταχύτερος όποιος διανύει **μεγαλύτερη απόσταση**.
+
+> [!important]
+> Η ταχύτητα συνδέει το **μήκος της διαδρομής** με τον **χρόνο**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μήκος διαδρομής ή μετατόπιση;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611030224_34-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Αγώνας $100\\text{ m}$ σε πισίνα $50\\text{ m}$: μήκος διαδρομής $s=100\\text{ m}$, αλλά μετατόπιση $\\Delta x=0$!
+
+> [!important]
+> Το μήκος της διαδρομής $s$ **δεν** είναι το ίδιο με τη μετατόπιση.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μέση ταχύτητα
+
+Μέση ταχύτητα είναι το πηλίκο του **συνολικού μήκους της διαδρομής** προς το αντίστοιχο **χρονικό διάστημα**:
+
+$$\\upsilon\_{\\mu}=\\frac{s}{\\Delta t}$$
+
+> [!tip]
+> Αν ξεκινάμε το χρονόμετρο από το $0$: $\\upsilon\_{\\mu}=\\dfrac{s}{t}$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μονάδες ταχύτητας
+
+Η ταχύτητα είναι **παράγωγο μέγεθος** (προκύπτει από μήκος και χρόνο).
+
+- **S.I.:** $1\\text{ m/s}$ (μέτρο ανά δευτερόλεπτο)
+- **Καθημερινή ζωή:** $\\text{km/h}$
+- **Άλλες:** $\\text{cm/s}$, $\\text{mi/h}$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Παράδειγμα: Αθήνα - Θεσσαλονίκη
+
+Σιδηροδρομική απόσταση $s=500\\text{ km}$.
+
+- **Επιβατηγό** ($5\\text{ h}$): $\\upsilon\_{\\mu}=\\frac{500\\text{ km}}{5\\text{ h}}=100\\text{ km/h}$
+- **Εμπορικό** ($9\\text{ h}$): $\\upsilon\_{\\mu}=\\frac{500}{9}\\text{ km/h}$, λιγότερο από $56\\text{ km/h}$
+
+> [!important]
+> Ίδια διαδρομή, λιγότερος χρόνος $\\Rightarrow$ μεγαλύτερη μέση ταχύτητα.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η μέση ταχύτητα «κρύβει» λεπτομέρειες
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611030224_34-3.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Ένα αυτοκίνητο επιταχύνει, φρενάρει, σταματά στα φανάρια.
+
+> [!important]
+> Η μέση ταχύτητα αφορά **όλη** τη διαδρομή. Δεν μας λέει πόσο γρήγορα κινούνταν σε **κάθε στιγμή**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Στιγμιαία ταχύτητα
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611030224_34-4.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+**Στιγμιαία ταχύτητα** είναι η ταχύτητα ενός κινητού σε μια **συγκεκριμένη χρονική στιγμή**.
+
+> [!tip]
+> Το **ταχύμετρο** (κοντέρ) δείχνει τη στιγμιαία ταχύτητα.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Παγίδα: μέση ταχύτητα ≠ μέσος όρος!
+
+Ανεβαίνω $60\\text{ km}$ με $30\\text{ km/h}$ ($2\\text{ h}$) και κατεβαίνω $60\\text{ km}$ με $60\\text{ km/h}$ ($1\\text{ h}$).
+
+«Η μέση ταχύτητα είναι $45\\text{ km/h}$» $\\rightarrow$ **ΟΧΙ!**
+
+> [!important]
+> $\\upsilon\_{\\mu}=\\frac{120\\text{ km}}{3\\text{ h}}=40\\text{ km/h}$. Πάντα: **συνολική διαδρομή / συνολικός χρόνος**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μετατροπή μονάδων
+
+$$1\\text{ m/s}=\\frac{\\frac{1}{1000} \\text{ km}}{\\frac{1}{3600}\\text{ h}}=\\frac{{3600 \\text{ km}}}{1000 \\text{ h}}=3{,}6\\frac{\\text{ km}}{\\text{h}}$$
+
+- Από $\\text{m/s}$ σε $\\text{km/h}$: **πολλαπλασιάζουμε** με $3{,}6$
+- Από $\\text{km/h}$ σε $\\text{m/s}$: **διαιρούμε** με $3{,}6$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ας μετατρέψουμε!
+
+- Μέλισσα: $5\\text{ m/s}=5\\cdot3{,}6\\text{ km/h}=18\\text{ km/h}$
+- Αυτοκίνητο: $72\\text{ km/h}=\\frac{72}{3{,}6}\\text{ m/s}=20\\text{ m/s}$
+- Γεράκι σε κατάδυση: $37\\text{ m/s}=$ ; (απάντηση: $133{,}2\\text{ km/h}$)
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η κλίμακα των ταχυτήτων
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611030224_34-5.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+- **Φως:** $c=300.000\\text{ km/s}=3\\cdot10^{8}\\text{ m/s}$, το ανώτατο όριο στη φύση.
+- Φτάνει από τον Ήλιο στη Γη σε περίπου $8\\text{ min}$.
+- **Παγετώνας:** μόλις $0{,}1\\text{ mm}$ σε κάθε δευτερόλεπτο!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Γατόπαρδος εναντίον ανθρώπου
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611030224_34-6.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Ο γατόπαρδος φτάνει τα $105\\text{ km/h}$, αλλά μόνο για λίγα δευτερόλεπτα. Οι κυνηγοί της Καλαχάρι τον πιάνουν με **αντοχή**.
+
+> [!question]
+> Ποιος έχει μεγαλύτερη **στιγμιαία** και ποιος μεγαλύτερη **μέση** ταχύτητα σε μια καταδίωξη πολλών ωρών;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#1c4d6c" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/physics/Karteles2611030224_34/quiz/Kouiz2611030227_34.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#physics" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>

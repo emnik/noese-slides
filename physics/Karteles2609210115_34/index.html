@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>1.3 Το ηλεκτρικό φορτίο στο εσωτερικό του ατόμου</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το μυστήριο της τριβής
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2609210115_34-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Όταν τρίβουμε ένα μπαλόνι στα μαλλιά μας, αποκτά ηλεκτρικό φορτίο και κολλάει στον τοίχο.
+
+> [!question]
+> Από πού "εμφανίζεται" ξαφνικά αυτό το φορτίο; Δημιουργείται από το τρίψιμο ή προϋπήρχε κάπου;
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι προτείνεις;
+
+Πριν συνεχίσουμε, διάλεξε μία πρόβλεψη:
+
+- Δημιουργείται καινούργιο φορτίο από την τριβή
+- Το φορτίο μεταφέρεται από το ένα σώμα στο άλλο
+- Το φορτίο του υφάσματος καταστρέφεται
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το πλανητικό πρότυπο του ατόμου
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2609210115_34-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Κάθε άτομο έχει έναν πυρήνα, γύρω από τον οποίο περιφέρονται τα ηλεκτρόνια.
+
+> [!important]
+> Ο πυρήνας έχει θετικό φορτίο, τα ηλεκτρόνια αρνητικό — γι' αυτό ο πυρήνας τα έλκει.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μέσα στον πυρήνα
+
+Ο πυρήνας αποτελείται από δύο είδη σωματιδίων:
+
+- Πρωτόνια: θετικό φορτίο
+- Νετρόνια: μηδενικό φορτίο (ουδέτερα)
+
+Τα πρωτόνια και τα νετρόνια έχουν σχεδόν ίση μάζα.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το ηλεκτρόνιο
+
+Το ηλεκτρόνιο είναι πολύ ελαφρύτερο από το πρωτόνιο και το νετρόνιο.
+
+Έχει αρνητικό φορτίο και περιφέρεται γύρω από τον πυρήνα.
+
+> [!tip]
+> Όλα τα ηλεκτρόνια είναι όμοια: έχουν την ίδια μάζα και το ίδιο φορτίο.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το στοιχειώδες φορτίο
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2609210115_34-3.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Το πρωτόνιο έχει φορτίο $+1{,}6 \\times 10^{-19}\\ C$, το ηλεκτρόνιο $-1{,}6 \\times 10^{-19}\\ C$.
+
+> [!important]
+> Είναι τα μικρότερα ελεύθερα φορτία που έχουν παρατηρηθεί στη φύση.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ουδέτερο άτομο ή ιόν;
+
+Σε κάθε άτομο ο αριθμός των πρωτονίων ισούται με τον αριθμό των ηλεκτρονίων.
+
+Το ολικό φορτίο είναι μηδέν — το άτομο είναι **ηλεκτρικά ουδέτερο**.
+
+> [!important]
+> Αν ένα άτομο χάσει ή κερδίσει ηλεκτρόνια, παύει να είναι ουδέτερο και γίνεται **ιόν**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πώς φορτίζεται ένα σώμα
+
+Ένα σώμα φορτίζεται όταν προσλαμβάνει ή αποβάλλει ηλεκτρόνια.
+
+- Περίσσεια ηλεκτρονίων → αρνητικό φορτίο
+- Έλλειμμα ηλεκτρονίων → θετικό φορτίο
+
+Η ενέργεια για την απόσπαση ηλεκτρονίων δίνεται π.χ. με τριβή.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το παράδειγμα του γυαλιού και του υφάσματος
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2609210115_34-4.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Όταν τρίβουμε γυαλί με μάλλινο ύφασμα, ηλεκτρόνια μεταφέρονται από το γυαλί στο ύφασμα.
+
+> [!important]
+> Το γυαλί αποκτά **θετικό** φορτίο (έλλειμμα), το ύφασμα **αρνητικό** (περίσσεια).
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μετακινούνται τα πρωτόνια;
+
+Θα περίμενε κανείς ότι στην τριβή μετακινούνται και πρωτόνια. → **ΟΧΙ**
+
+Τα πρωτόνια έχουν μεγάλη μάζα και είναι παγιδευμένα στον πυρήνα.
+
+> [!important]
+> Στη φόρτιση σωμάτων μετακινούνται **μόνο ηλεκτρόνια**, ποτέ πρωτόνια.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Αρχή διατήρησης του ηλεκτρικού φορτίου
+
+Τα ηλεκτρόνια δεν παράγονται ούτε καταστρέφονται — απλώς μεταφέρονται.
+
+> [!important]
+> Το ολικό φορτίο ενός απομονωμένου συστήματος παραμένει πάντα σταθερό.
+
+Άρα το φορτίο δεν "δημιουργείται" από την τριβή, μόνο μεταφέρεται.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Κβάντωση του ηλεκτρικού φορτίου
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2609210115_34-5.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Το φορτίο κάθε σώματος είναι πάντα ακέραιο πολλαπλάσιο του στοιχειώδους φορτίου.
+
+> [!tip]
+> Όπως τα χρήματα υπάρχουν ως πολλαπλάσια του λεπτού, το φορτίο υπάρχει σε "κβάντα".
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Γιατί υπάρχουν μόνο δύο είδη φορτίου
+
+Στο εσωτερικό των ατόμων υπάρχουν μόνο δύο φορτισμένα σωματίδια: πρωτόνιο και ηλεκτρόνιο.
+
+Γι' αυτό στη φύση εμφανίζονται μόνο δύο είδη φορτίου: **θετικό** και **αρνητικό**.
+
+> [!tip]
+> Ο Franklin ονόμασε αυθαίρετα το φορτίο του γυαλιού "θετικό" και του ηλέκτρου "αρνητικό".
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Εφαρμογή: Η γεννήτρια Van de Graaff
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2609210115_34-6.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Η γεννήτρια μεταφέρει τεράστιο αριθμό ηλεκτρονίων στο σώμα του ανθρώπου.
+
+Τα μαλλιά, αποκτώντας το ίδιο φορτίο, απωθούνται μεταξύ τους και "στέκονται όρθια".
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Εφαρμογή: Ο κεραυνός
+
+Μέσα στα σύννεφα, η τριβή ανάμεσα σε σταγονίδια και πάγο διαχωρίζει τα φορτία.
+
+Όταν η διαφορά φορτίου γίνει τεράστια, εκατομμύρια ηλεκτρόνια μεταφέρονται απότομα στο έδαφος.
+
+> [!tip]
+> Ο κεραυνός είναι μια γιγάντια, φυσική εκφόρτιση — η ίδια αρχή με τον σπινθήρα του γυαλιού, σε άλλη κλίμακα.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#3875ae" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/physics/Karteles2609210115_34/quiz/Kouiz2609210123_52.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#physics" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>

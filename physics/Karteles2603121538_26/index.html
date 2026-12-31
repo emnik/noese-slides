@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Στροφορμή</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το Μπαλάκι και ο Πλανήτης
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-1.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Τι κοινό έχει ένα μπαλάκι δεμένο σε νήμα που περιστρέφεται, με την τροχιά της Γης γύρω από τον Ήλιο;
+Γιατί και στις δύο περιπτώσεις κανείς δεν "δίνει ώθηση", αλλά η περιστροφή συνεχίζεται;
+Ας δούμε ποιος "κρύβεται" πίσω από αυτό...
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι είναι η Στροφορμή;
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-2.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Είναι **διανυσματικό φυσικό μέγεθος** που χαρακτηρίζει τα περιστρεφόμενα σώματα.
+$$L = p \\cdot r = m \\cdot \\upsilon \\cdot r$$
+Μονάδα μέτρησης (S.I): $kg \\cdot m^2 / sec$
+
+> [!important] Η απόσταση $r$ είναι η **κάθετη** απόσταση του φορέα της ταχύτητας από τον άξονα περιστροφής!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Κανόνας Δεξιού Χεριού
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-3.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Προς τα πού δείχνει η στροφορμή; Δεν ακολουθεί την ταχύτητα!
+Χρησιμοποιούμε τον **κανόνα του δεξιού χεριού**:
+- Δάχτυλα: Ακολουθούν τη φορά της περιστροφής.
+- Αντίχειρας: Δείχνει την κατεύθυνση της στροφορμής $\\vec{L}$.
+
+> [!note] Η κατεύθυνση είναι πάντα **κάθετη** στο επίπεδο της κίνησης.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ας θυμηθούμε λίγο τα παλιά...
+
+**Στην ευθύγραμμη κίνηση**, γνωρίζουμε ότι:
+- Θυμηθείτε τη γενικευμένη μορφή του θεμελιώδη νόμου της μηχανικής: $\\frac{\\Delta p}{\\Delta t}=\\Sigma \\bar F$. 
+- Όσο μεγαλύτερη είναι η αλλαγή στην ορμή του σώματος, ή όσο πιο γρήγορα θέλω να την αλλάξω, τόσο μεγαλύτερη δύναμη πρέπει να ασκήσω (άρα τόσο πιο δύσκολο είναι)!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η έννοια της Στροφορμής
+
+Αντίστοιχα, **στην περιστροφική κίνηση**:
+- Η αντίστοιχη σχέση είναι ο θεμελιώδης νόμος της στροφικής (που θα δούμε στη συνέχεια): $\\frac{\\Delta L}{\\Delta t} = \\Sigma \\bar \\tau$. 
+- Όσο μεγαλύτερη είναι η αλλαγή στην στροφορμή του σώματος, ή όσο πιο γρήγορα θέλω να την αλλάξω, τόσο μεγαλύτερη ροπή\* πρέπει να ασκήσω (άρα τόσο πιο δύσκολο είναι)!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Στροφορμή στην Κυκλική Κίνηση
+
+Για ένα υλικό σημείο μάζας $m$ σε κυκλική τροχιά ακτίνας $r$:
+$$L = m \\cdot \\upsilon \\cdot r$$
+
+Δεδομένου ότι $\\upsilon = \\omega \\cdot r$:
+
+> [!info] Προκύπτει ο χρήσιμος τύπος: $L = m \\cdot r^2 \\cdot \\omega$
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πώς Αλλάζει η Στροφορμή;
+
+Στην ευθύγραμμη, η δύναμη αλλάζει την ορμή.
+Στην περιστροφική, η **ροπή ($\\Sigma\\tau$)** αλλάζει τη στροφορμή!
+**Θεμελιώδης Νόμος της Στροφικής:**
+$$\\frac{d\\vec{L}}{dt} = \\Sigma \\vec{\\tau}$$
+
+> [!note] Ο ρυθμός μεταβολής της στροφορμής ενός σώματος ισούται με τη συνισταμένη ροπή που ασκείται πάνω του.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Συστήματα Σωμάτων & Στροφορμή
+
+Όταν έχουμε πολλά σώματα (σύστημα), κοιτάμε **μόνο τις εξωτερικές ροπές** ($\\Sigma\\tau\_{\\epsilon\\xi}$)!
+$$\\frac{d\\vec{L}\_{\\sigma\\upsilon\\sigma\\tau}}{dt} = \\Sigma \\vec{\\tau}\_{\\epsilon\\xi}$$
+Οι εσωτερικές ροπές αλληλοαναιρούνται και δεν αλλάζουν τη συνολική στροφορμή του συστήματος.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Αρχή Διατήρησης της Στροφορμής (Α.Δ.Σ.)
+
+Τι συμβαίνει αν **δεν υπάρχουν** εξωτερικές ροπές ($\\Sigma \\vec{\\tau}\_{\\epsilon\\xi} = 0$);
+Η στροφορμή του συστήματος παραμένει **σταθερή**!
+$$\\vec{L}\_{\\alpha \\rho \\chi} = \\vec{L}\_{\\tau \\epsilon \\lambda}$$
+
+> [!success] Αυτός είναι ο λόγος που αν τραβήξουμε το νήμα στην αρχική μας εικόνα μικραίνοντας την ακτίνα ($r$), το μπαλάκι περιστρέφεται ταχύτερα!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ευθύγραμμη Κίνηση & Στροφορμή;
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-4.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Ναι! Ένα σώμα που κινείται ευθύγραμμα **έχει στροφορμή** ως προς ένα σημείο που δεν βρίσκεται στην πορεία του.
+$$L = m \\cdot \\upsilon \\cdot r$$
+Η απόσταση $r$ είναι η **κάθετη απόσταση** της διεύθυνσης κίνησης από το σημείο.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το Άλμα στο "Γύρω-Γύρω Όλοι"
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-5.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Ένα παιδί τρέχει και πηδάει σε ακίνητο δίσκο. Ο δίσκος αρχίζει να περιστρέφεται!
+Επειδή $\\Sigma \\vec{\\tau}\_{\\epsilon\\xi} = 0$, ισχύει η Α.Δ.Σ.
+Η αρχική στροφορμή του παιδιού διατηρήθηκε και έγινε στροφορμή όλου του συστήματος (παιδί + δίσκος).
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το Πλάγιο Χτύπημα (Κρούση)
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-6.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Αν ένα αυτοκίνητο δεχτεί πλάγιο χτύπημα εκτός του κέντρου μάζας του, αρχίζει να **περιστρέφεται** ταυτόχρονα με την αλλαγή της πορείας του.
+Η περιστροφή οφείλεται στη **ροπή** της δύναμης κατά τη διάρκεια της κρούσης.
+Μεταβολή Στροφορμής: $\\Delta L = \\tau \\cdot \\Delta t$.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Όταν "Τραβάμε" ένα Σώμα προς τα Μέσα
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2603121538_26-7.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Αν σε ένα σώμα που κάνει κυκλική κίνηση, ασκήσουμε **ολοένα και μεγαλύτερη δύναμη** προς το κέντρο, ακολουθεί **σπειροειδή τροχιά**.
+Η δύναμη αυτή **δεν είναι πλέον κάθετη** στην τροχιά σε κάθε της σημείο.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Σπειροειδής Τροχιά και Έργο!
+
+Επειδή η νέα δύναμη κατευθύνεται προς το κέντρο, έχει πλέον **δύο συνιστώσες**:
+1. Μία *κάθετη* στη νέα τροχιά (δρα ως νέα κεντρομόλος).
+2. Μία *εφαπτόμενη* στην τροχιά (επιτρόχια).
+
+> [!important] Η εφαπτόμενη συνιστώσα **παράγει έργο**! Άρα αυξάνει την ταχύτητα και την Κινητική Ενέργεια του σώματος!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="has-dark-background drop" template="" data-background-color="#394a59" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/physics/Karteles2603121538_26/quiz/Kouiz2606051045_29.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#physics" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>
