@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Κίνηση και Μετακίνηση: Είναι το ίδιο;</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Κίνηση και Μετακίνηση: Είναι το ίδιο;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Κάθε ζώο μπορεί να κινείται; Κάθε ζώο μπορεί να μετακινείται;
+
+Σκεφτείτε ένα κοράλλι, μια ανεμώνη, την ύδρα ή ένα δέντρο στο δάσος.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Ύδρα: Κινείται χωρίς να Μετακινείται!
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-19.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Η **ύδρα** ζει προσκολλημένη μόνιμα στον βυθό:
+
+- Κινεί τα πλοκάμια της για να συλλάβει την τροφή της
+- Δεν αλλάζει όμως ποτέ θέση στον χώρο (δεν μετακινείται)
+- Αποδεικνύει ότι η **κίνηση** δεν ταυτίζεται με τη **μετακίνηση**!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Κίνηση vs Μετακίνηση: Η Βασική Διάκριση
+
+Η **κίνηση** είναι η αλλαγή θέσης μερών του σώματος (όλοι οι οργανισμοί).
+
+Η **μετακίνηση** είναι η αλλαγή θέσης ολόκληρου του σώματος στον χώρο.
+
+> [!important] Γιατί μετακινούνται τα ζώα;
+> Για να αναζητήσουν τροφή, να βρουν ταίρι και να αποφύγουν τους εχθρούς.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Μονοκύτταροι: Πώς Κινούνται στο Νερό;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Οι μονοκύτταροι οργανισμοί κινούνται με απλούς τρόπους:
+
+- **Ψευδοπόδια (προσωρινές προεκβολές)**: απλώνουν το σώμα τους σαν «χεράκια» και σέρνονται (Αμοιβάδα)
+- **Μαστίγια**: έχουν μια μακριά ουρίτσα που γυρίζει σαν προπέλα (Ευγλήνη)
+- **Βλεφαρίδες**: έχουν πολλές μικρές τριχίτσες που κωπηλατούν γρήγορα (Παραμήκιο)
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Στήριξη στα Φυτά
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-18.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Η ηλιακή ακτινοβολία είναι απαραίτητη για τη φωτοσύνθεση. 
+
+Τα φυτά στηρίζονται για να κρατούν τα φύλλα στον ήλιο.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ρίζα, Βλαστός και Ξύλωμα
+
+- **Ρίζα**: συγκρατεί και στερεώνει ολόκληρο το φυτό στο έδαφος
+- **Βλαστός & Κορμός**: στηρίζουν τα φύλλα όρθια απέναντι στον άνεμο και τη βαρύτητα
+- **Ξύλωμα**: σκληροί και αδιάβροχοι αγωγοί που μεταφέρουν ουσίες και αποτελούν το ξύλο στον κορμό των δέντρων
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ασπόνδυλα και Σπονδυλωτά
+
+Τα ζώα χωρίζονται σε δύο μεγάλες ομάδες:
+
+- **Ασπόνδυλα**: **δεν διαθέτουν σπονδυλική στήλη** (π.χ. ύδρα, μέδουσα, σκουλήκια, έντομα)
+- **Σπονδυλωτά**: **διαθέτουν σπονδυλική στήλη** (π.χ. ψάρια, βάτραχοι, φίδια, πτηνά, θηλαστικά)
+- Και οι δύο ομάδες χρειάζονται στήριξη για να διατηρούν το σχήμα τους και να κινούνται
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Στήριξη και Κίνηση στα Ασπόνδυλα
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-4.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Τα ασπόνδυλα στηρίζονται χωρίς σπονδυλική στήλη:
+
+- **Υδροστατικός σκελετός**: υγρά υπό πίεση στο εσωτερικό (π.χ. ύδρα, μέδουσα, γεωσκώληκας)
+- **Εξωσκελετός**: σκληρό εξωτερικό περίβλημα στα αρθρόποδα (έντομα, καβούρια)
+- **Έκδυση**: αποβάλλουν περιοδικά τον παλιό σκληρό εξωσκελετό για να μεγαλώσουν
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Στήριξη και Κίνηση στα Σπονδυλωτά
+
+Όλα τα σπονδυλωτά διαθέτουν εσωτερικό σκελετό (**ενδοσκελετό**):
+
+- **Σπονδυλική στήλη**: ο κεντρικός άξονας από σπονδύλους (χαρακτηριστικό όλων των σπονδυλωτών)
+- **Κρανίο και θώρακας**: προστατεύουν τον εγκέφαλο, την καρδιά και τους πνεύμονες
+- **Σκελετός άκρων**: στηρίζει το σώμα και επιτρέπει τη μετακίνηση
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Προσαρμογές Μετακίνησης των Σπονδυλωτών
+
+Τα σπονδυλωτά προσαρμόζονται στο περιβάλλον όπου ζουν:
+
+- **Στο νερό (ψάρια)**: υδροδυναμικό σχήμα και πτερύγια
+- **Στον αέρα (πτηνά)**: πτέρυγες και ελαφρύς σκελετός με κοίλα (κούφια) οστά
+- **Στην ξηρά (θηλαστικά, ερπετά)**: άκρα για βάδισμα/τρέξιμο ή έρπυση (φίδια)
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ο Σκελετός του Ανθρώπου: Κορμός και Άκρα
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-7.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Ο άνθρωπος είναι σπονδυλωτό ζώο με ενδοσκελετό 206 οστών:
+
+- **Σκελετός του κορμού**: κρανίο, θώρακας και σπονδυλική στήλη
+- **Σκελετός των άκρων**: άνω άκρα (χέρια) και κάτω άκρα (πόδια)
+- Είναι διαμορφωμένος κατάλληλα για την όρθια στάση
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τα Οστά του Κρανίου
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-13.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Το κρανίο προστατεύει τον εγκέφαλο και τα αισθητήρια όργανα:
+
+- **Μετωπιαίο**: το πλατύ οστό στο μέτωπο
+- **Βρεγματικά και Κροταφικά**: τα οστά στην κορυφή και στα πλάγια του κεφαλιού
+- **Άνω και Κάτω γνάθος**: η κάτω γνάθος είναι το μοναδικό κινητό οστό του κρανίου
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Σπονδυλική Στήλη και Θώρακας
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-14.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Στηρίζουν το σώμα και προστατεύουν την καρδιά και τους πνεύμονες:
+
+- **Σπονδυλική στήλη**: αποτελείται από σπονδύλους και προστατεύει τον νωτιαίο μυελό
+- **Πλευρές**: 12 ζεύγη οστών που περιβάλλουν τον θώρακα
+- **Στέρνο**: το πλατύ οστό μπροστά στο στήθος όπου ενώνονται οι πλευρές
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τα Οστά των Άνω Άκρων
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-15.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Τα οστά που σχηματίζουν τα άνω άκρα (χέρια):
+
+- **Ώμος**: ωμοπλάτη και κλείδα
+- **Βραχίονας και πήχης**: βραχιόνιο οστό, κερκίδα και ωλένη
+- **Χέρι**: φάλαγγες δακτύλων
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τα Οστά των Κάτω Άκρων
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611032227_45-16.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Τα οστά που στηρίζουν το σώμα και βοηθούν στη βάδιση:
+
+- **Λεκάνη**: ανώνυμο οστό
+- **Μηρός και κνήμη**: μηριαίο, επιγονατίδα, κνήμη και περόνη
+- **Πόδι**: φάλαγγες δακτύλων
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ας δούμε τι μάθαμε!
+
+[Μέρη του ανθρώπινου σκελετού (αντιστοίχιση)](https://lor.photodentro.edu.gr/items/2dd4d751-9e67-4d3c-9607-5f4baebef4e3/player)
+
+[Συναρμολόγησε τον ανθρώπινο σκελετό!](https://lor.photodentro.edu.gr/items/f6c9ee73-4ee7-42ee-9e17-6f7e8cf4c63a/player)
+
+[Κουίζ](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/biology/Karteles2611032227_45/quiz/Kouiz2611032349_06.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#biology" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>
