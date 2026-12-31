@@ -1,0 +1,699 @@
+/**
+ * Dracula Dark theme for reveal.js.
+ * Based on https://draculatheme.com
+ */
+/**
+ * Dracula colors by Zeno Rocha
+ * https://draculatheme.com/contribute
+ */
+html * {
+  color-profile: sRGB;
+  rendering-intent: auto;
+}
+
+section.has-light-background, section.has-light-background h1, section.has-light-background h2, section.has-light-background h3, section.has-light-background h4, section.has-light-background h5, section.has-light-background h6 {
+  color: #282A36;
+}
+
+/*********************************************
+ * GLOBAL STYLES
+ *********************************************/
+:root {
+  --r-background-color: #282A36;
+  --r-main-font: -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif;
+  --r-main-font-size: 3.3em;
+  --r-main-color: #F8F8F2;
+  --r-block-margin: 20px;
+  --r-heading-margin: 0 0 20px 0;
+  --r-heading-font: League Gothic, Impact, sans-serif;
+  --r-heading-color: #BD93F9;
+  --r-heading-line-height: 1.2;
+  --r-heading-letter-spacing: normal;
+  --r-heading-text-transform: none;
+  --r-heading-text-shadow: none;
+  --r-heading-font-weight: normal;
+  --r-heading1-text-shadow: none;
+  --r-heading1-size: 2.8em;
+  --r-heading2-size: 1.9em;
+  --r-heading3-size: 1.5em;
+  --r-heading4-size: 1em;
+  /* sizes for default slides width-height (960x700)
+  --r-main-font-size: 30px;
+  --r-main-color: #F8F8F2;
+  --r-block-margin: 15px;
+  --r-heading-margin: 0 0 5px 0;
+  --r-heading-font: League Gothic, Impact, sans-serif;
+  --r-heading-color: #BD93F9;
+  --r-heading-line-height: 1.2;
+  --r-heading-letter-spacing: normal;
+  --r-heading-text-transform: none;
+  --r-heading-text-shadow: none;
+  --r-heading-font-weight: normal;
+  --r-heading1-text-shadow: none;
+  --r-heading1-size: 2.0em;
+  --r-heading2-size: 1.8em;
+  --r-heading3-size: 1.5em;
+  --r-heading4-size: 1em;
+  */
+  --r-code-font: Fira Code, Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospace;
+  --r-link-color: #FF79C6;
+  --r-link-color-dark: rgb(255, 64.6, 174.0089552239);
+  --r-link-color-hover: #8BE9FD;
+  --r-selection-background-color: #44475A;
+  --r-selection-color: #fff;
+  --r-overlay-element-bg-color: 240, 240, 240;
+  --r-overlay-element-fg-color: 0, 0, 0;
+}
+
+.reveal-viewport {
+  background: #282A36;
+  background-color: var(--r-background-color);
+}
+
+.reveal {
+  font-family: var(--r-main-font);
+  font-size: var(--r-main-font-size);
+  font-weight: normal;
+  color: var(--r-main-color);
+}
+
+.reveal ::selection {
+  color: var(--r-selection-color);
+  background: var(--r-selection-background-color);
+  text-shadow: none;
+}
+
+.reveal ::-moz-selection {
+  color: var(--r-selection-color);
+  background: var(--r-selection-background-color);
+  text-shadow: none;
+}
+
+.reveal .slides section,
+.reveal .slides section > section {
+  line-height: 1.3;
+  font-weight: inherit;
+}
+
+
+/*********************************************
+ * HEADERS
+ *********************************************/
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  margin: var(--r-heading-margin);
+  color: var(--r-heading-color);
+  font-family: var(--r-heading-font);
+  font-weight: var(--r-heading-font-weight);
+  line-height: var(--r-heading-line-height);
+  letter-spacing: var(--r-heading-letter-spacing);
+  text-transform: var(--r-heading-text-transform);
+  text-shadow: var(--r-heading-text-shadow);
+  word-wrap: break-word;
+}
+
+.reveal h1 {
+  font-size: var(--r-heading1-size);
+}
+
+.reveal h2 {
+  font-size: var(--r-heading2-size);
+}
+
+.reveal h3 {
+  font-size: var(--r-heading3-size);
+}
+
+.reveal h4 {
+  font-size: var(--r-heading4-size);
+}
+
+.reveal h1 {
+  text-shadow: var(--r-heading1-text-shadow);
+}
+
+/*********************************************
+ * OTHER
+ *********************************************/
+.reveal p {
+  margin: var(--r-block-margin) 0;
+  line-height: 1.8;
+}
+
+/* Remove trailing margins after titles */
+.reveal h1:last-child,
+.reveal h2:last-child,
+.reveal h3:last-child,
+.reveal h4:last-child,
+.reveal h5:last-child,
+.reveal h6:last-child {
+  margin-bottom: 0;
+}
+
+/* Ensure certain elements are never larger than the slide itself */
+.reveal img,
+.reveal video,
+.reveal iframe {
+  max-width: 95%;
+  max-height: 95%;
+}
+
+.reveal strong,
+.reveal b {
+  font-weight: bold;
+}
+
+.reveal em {
+  font-style: italic;
+}
+
+.reveal ol,
+.reveal dl,
+.reveal ul {
+  display: inline-block;
+  text-align: left;
+  margin: 0 0 0 1.2em;
+  line-height: 1.5em;
+}
+
+.reveal ol {
+  list-style-type: decimal;
+}
+
+.reveal ul {
+  list-style-type: disc;
+}
+
+.reveal ul ul {
+  list-style-type: square;
+}
+
+.reveal ul ul ul {
+  list-style-type: circle;
+}
+
+.reveal ul ul,
+.reveal ul ol,
+.reveal ol ol,
+.reveal ol ul {
+  display: block;
+  margin-left: 40px;
+}
+
+.reveal dt {
+  font-weight: bold;
+}
+
+.reveal dd {
+  margin-left: 40px;
+}
+
+.reveal blockquote {
+  display: block;
+  position: relative;
+  width: 95%;
+  margin: var(--r-block-margin) auto;
+  padding: 0.25em 0.7em 0.25em 0.8em;
+  font-size: 0.85em;
+  font-style: normal;
+  text-align: left;
+  line-height: 1.35;
+  background: rgba(189, 147, 249, 0.12);
+  border-left: 0.25em solid #BD93F9;
+  border-radius: 0 10px 10px 0;
+  box-shadow: none;
+  color: var(--r-main-color) !important;
+}
+
+.reveal blockquote p {
+  margin: 0;
+  text-align: left;
+}
+
+.reveal blockquote strong,
+.reveal blockquote b {
+  color: #FFB86C;
+}
+
+.reveal q {
+  font-style: italic;
+}
+
+.reveal pre {
+  display: block;
+  position: relative;
+  width: 90%;
+  margin: var(--r-block-margin) auto;
+  text-align: left;
+  font-size: 0.85em;
+  font-family: var(--r-code-font);
+  line-height: 1.2em;
+  word-wrap: break-word;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.reveal code {
+  font-family: var(--r-code-font);
+  text-transform: none;
+  tab-size: 2;
+}
+
+.reveal pre code {
+  display: block;
+  padding: 5px;
+  overflow: auto;
+  max-height: 400px;
+  word-wrap: normal;
+}
+
+.reveal .code-wrapper {
+  white-space: normal;
+}
+
+.reveal .code-wrapper code {
+  white-space: pre;
+}
+
+.reveal table {
+  margin: var(--r-block-margin) auto;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.reveal table th {
+  font-weight: bold;
+}
+
+.reveal table th,
+.reveal table td {
+  text-align: left;
+  padding: 0.2em 0.5em 0.2em 0.5em;
+  border-bottom: 1px solid;
+}
+
+.reveal table th[align=center],
+.reveal table td[align=center] {
+  text-align: center;
+}
+
+.reveal table th[align=right],
+.reveal table td[align=right] {
+  text-align: right;
+}
+
+.reveal table tbody tr:last-child th,
+.reveal table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.reveal sup {
+  vertical-align: super;
+  font-size: smaller;
+}
+
+.reveal sub {
+  vertical-align: sub;
+  font-size: smaller;
+}
+
+.reveal small {
+  display: inline-block;
+  font-size: 0.6em;
+  line-height: 1.2em;
+  vertical-align: top;
+}
+
+.reveal small * {
+  vertical-align: top;
+}
+
+.reveal img {
+  margin: var(--r-block-margin) 0;
+}
+
+/* Container for the Callout */
+.reveal .callout {
+  margin: var(--r-block-margin) auto;
+  padding: 0;
+  border-left: 10px solid var(--r-link-color); /* Pink border like Obsidian */
+  background: rgba(255, 255, 255, 0.05); 
+  max-width: 95%;
+  border-radius: 4px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.reveal .callout:not(:has(.callout-content)) .callout-title {
+  border-left:0px;
+}
+
+/* The Title Bar */
+.reveal .callout-title {
+  padding: 10px 15px;
+  background: rgba(189, 147, 249, 0.1); /* Subtle purple tint */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* The Title Text */
+.reveal .callout-title-inner {
+  font-weight: 400;
+  font-size: 0.85em; 
+  /*color: var(--r-heading-color);
+  /*text-transform: uppercase;*/
+  letter-spacing: 1px;
+}
+
+.reveal .callout-icon {
+  color: var(--r-bold-color);
+}
+
+/* The Content Area */
+.reveal .callout-content {
+  padding: 15px;
+  font-size: 0.8em;
+}
+
+/* Make sure paragraphs inside don't have massive margins */
+.reveal .callout-content p {
+  margin: 0;
+}
+
+/*********************************************
+ * LINKS
+ *********************************************/
+.reveal a {
+  color: var(--r-link-color);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.reveal a:hover {
+  color: var(--r-link-color-hover);
+  text-shadow: none;
+  border: none;
+}
+
+.reveal .roll span:after {
+  color: #fff;
+  background: var(--r-link-color-dark);
+}
+
+/*********************************************
+ * Frame helper
+ *********************************************/
+.reveal .r-frame {
+  border: 4px solid var(--r-main-color);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.reveal a .r-frame {
+  transition: all 0.15s linear;
+}
+
+.reveal a:hover .r-frame {
+  border-color: var(--r-link-color);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.55);
+}
+
+/*********************************************
+ * NAVIGATION CONTROLS
+ *********************************************/
+.reveal .controls {
+  color: var(--r-link-color);
+}
+
+/*********************************************
+ * PROGRESS BAR
+ *********************************************/
+.reveal .progress {
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--r-link-color);
+}
+
+/*********************************************
+ * PRINT BACKGROUND
+ *********************************************/
+@media print {
+  .backgrounds {
+    background-color: var(--r-background-color);
+  }
+}
+:root {
+  --r-bold-color: #FFB86C;
+  --r-italic-color: #F1FA8C;
+  --r-inline-code-color: #50FA7B;
+  --r-list-bullet-color: #8BE9FD;
+}
+
+.reveal strong, .reveal b {
+  color: var(--r-bold-color);
+}
+.reveal em, .reveal i {
+  color: var(--r-italic-color);
+}
+.reveal code {
+  color: var(--r-inline-code-color);
+}
+.reveal ul li::marker, .reveal ol li::marker {
+  color: var(--r-list-bullet-color);
+}
+
+
+/* Embedded videos (![[x.mp4]]): Slides Extended gives them an inline `object-fit: scale-down` and no size, so a small video
+   stayed small and a portrait one overflowed the slide. Without a width in the embed (![[x.mp4|600]] sets one) the video gets a
+   box as wide as the slide and 950px tall; `contain` fits any shape (16:9, 4:3, 9:16) inside it, enlarging a small video. */
+.reveal video {
+  object-fit: contain !important;
+}
+.reveal section video:not([style*="width"]) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 950px;
+  max-height: none;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* COLUMS LAYOUT*/
+/* COLUMNS LAYOUT */
+.reveal .columns {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  /* Default: vertically centers the columns relative to each other */
+  align-items: center; 
+  justify-content: center;
+}
+
+.reveal .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  /* Centers content horizontally within the column */
+  align-items: center;    
+  /* Centers content vertically within the column */
+  justify-content: center; 
+}
+
+/* Alignment Helpers */
+.reveal .column.align-left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.reveal .column.align-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.reveal .column.align-center {
+  align-items: center;
+  text-align: center;
+}
+
+.reveal .slide-number {
+	position: absolute;
+	display: block;
+	right: 8px;
+	top: 8px;
+	bottom: unset;
+	z-index: 31;
+	font-family: Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 1;
+	color: #fff;
+	background-color: rgba( 0, 0, 0, 0.4 );
+	padding: 5px;
+}
+
+/*********************************************
+ * YOUTUBE IFRAMES
+ *********************************************/
+
+/* extended-slides.css */
+.yt-wrapper {
+    width: 80%;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    position: relative;
+    overflow: visible;
+}
+
+.yt-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    
+    /* The Scale Trick for large UI controls */
+    width: 66.66% !important; 
+    height: 66.66% !important;
+    transform: scale(1.5) !important;
+    transform-origin: 0 0 !important;
+    border: 0;
+}
+
+/* Portrait videos (e.g. 9:16) */
+.yt-wrapper-portrait {
+    width: 25%;
+    aspect-ratio: 9 / 16;
+    margin: 0 auto;
+    position: relative;
+    overflow: visible;
+}
+
+.yt-wrapper-portrait iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* The Scale Trick for large UI controls */
+    width: 66.66% !important;
+    height: 66.66% !important;
+    transform: scale(1.5) !important;
+    transform-origin: 0 0 !important;
+    border: 0;
+}
+
+
+/*********************************************
+ * ROTATE OVERLAY (mobile portrait mode)
+ *********************************************/
+#rotate-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #283b95 0%, #162252 100%);
+    color: white !important;
+    z-index: 10000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-size: 16px !important;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#rotate-overlay * {
+    color: white !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    text-shadow: none !important;
+    box-sizing: border-box;
+}
+
+#rotate-overlay .phone-icon {
+    width: 50px !important;
+    height: 80px !important;
+    border: 3px solid white !important;
+    border-radius: 6px !important;
+    position: relative !important;
+    margin-bottom: 25px !important;
+    animation: rotateDevice 2s ease-in-out infinite !important;
+    flex-shrink: 0;
+}
+
+#rotate-overlay .phone-icon::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: 5px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 10px !important;
+    height: 10px !important;
+    border: 2px solid white !important;
+    border-radius: 50% !important;
+    display: block !important;
+}
+
+@keyframes rotateDevice {
+    0%   { transform: rotate(0deg); }
+    30%  { transform: rotate(-90deg); }
+    70%  { transform: rotate(-90deg); }
+    100% { transform: rotate(0deg); }
+}
+
+#rotate-overlay .overlay-title {
+    font-size: 1.5rem !important;
+    font-weight: bold !important;
+    margin-bottom: 10px !important;
+    line-height: 1.3 !important;
+}
+
+#rotate-overlay .overlay-text {
+    font-size: 1rem !important;
+    opacity: 0.8;
+    max-width: 300px !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+}
+
+/* Εμφάνιση ΜΟΝΟ σε κινητά/tablets (touch devices) και ΜΟΝΟ σε Portrait */
+@media screen and (orientation: portrait) and (max-width: 1024px) and (pointer: coarse) {
+    #rotate-overlay {
+        display: flex !important;
+    }
+    .reveal {
+        display: none !important;
+    }
+}
+
+/* Click-to-zoom images (script js/image-zoom.js) */
+.reveal .slides img {
+  cursor: zoom-in;
+}
+
+.image-zoom-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 21, 28, 0.92);
+  cursor: zoom-out;
+  animation: image-zoom-in 0.2s ease-out;
+}
+
+.image-zoom-overlay img {
+  max-width: 95vw;
+  max-height: 95vh;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes image-zoom-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
