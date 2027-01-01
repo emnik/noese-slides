@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Σχεδόν κάθε μέρα σεισμός!</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Σχεδόν κάθε μέρα σεισμός!
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Στη χώρα μας γίνεται σχεδόν καθημερινά κάποιος σεισμός, μικρός ή μεγάλος.
+
+> Γιατί η Ελλάδα «τρέμει» τόσο συχνά;
+</div>
+
+<aside class="notes"><p>Αφήστε τα παιδιά να διατυπώσουν υποθέσεις πριν από την ερμηνεία.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ελλάδα ή Ρωσία;
+
+Σε ποια χώρα περιμένεις περισσότερους σεισμούς και ηφαίστεια;
+
+1. Στην Ελλάδα
+2. Στη Ρωσία
+3. Παντού το ίδιο
+</div>
+
+<aside class="notes"><p>Απάντηση: Ελλάδα. Η Ρωσία βρίσκεται μακριά από τα όρια των λιθοσφαιρικών πλακών και είναι γεωλογικά ανενεργή.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Κοινά αίτια δημιουργίας
+
+Σεισμοί και ηφαίστεια είναι δύο γεωλογικά φαινόμενα με **κοινά αίτια**.
+
+Συνυπάρχουν στις **τεκτονικά ενεργές ζώνες**, δηλαδή κατά κανόνα στα **όρια των λιθοσφαιρικών πλακών**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πώς κινούνται οι πλάκες;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+- **Σύγκλιση:** οι πλάκες πλησιάζουν και συγκρούονται
+- **Απόκλιση:** οι πλάκες απομακρύνονται
+- **Παράλληλη κίνηση:** συχνά προκαλεί σεισμούς
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ευρώπη: πού εντοπίζονται;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-7.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Η σεισμική και η ηφαιστειακή δράση εντοπίζονται κατά μήκος:
+
+- της **Αλπικής Πτύχωσης**
+- της **μεσοωκεάνιας ράχης του Ατλαντικού**
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Έντονη σεισμικότητα και ηφαιστειότητα
+
+> [!important] Ισλανδία • Ιταλία • Ελλάδα
+> Η Ισλανδία είναι η **πλέον ηφαιστειογενής χώρα** της Ευρώπης.
+
+Σεισμοί γίνονται και στην Ισπανία, στην Κροατία, στην Αλβανία, κοντά σε όρια πλακών.
+</div>
+
+<aside class="notes"><p>Στην Ισλανδία οι θερμοπίδακες (γκέιζερς) δείχνουν την έντονη ηφαιστειακή δράση.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ισλανδία και Μεσόγειος: ίδια ηφαίστεια;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-5.jpg" alt="" style="width: 600px; object-fit: fill">
+
+
+- **Ισλανδία:** οι πλάκες **απομακρύνονται** (απόκλιση)
+- **Μεσόγειος:** οι πλάκες **συγκρούονται** (σύγκλιση)
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ελλάδα: στο μέτωπο της σύγκρουσης
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-3.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Οι πλάκες της Ευρασίας και της Αφρικής συγκρούονται σε μέτωπο **μεγαλύτερο των 2.000 χιλιομέτρων**.
+
+> Η Ελλάδα είναι η **1η σε σεισμικότητα χώρα της Ευρώπης** και μία από τις 6 πιο σεισμογενείς του κόσμου!
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πού σείεται περισσότερο η Ελλάδα;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-8.png" alt="" style="width: 700px; object-fit: fill">
+
+
+Η πιο σεισμογενής περιοχή είναι το νοητό τόξο των **νησιών του Ιονίου, της Κρήτης και της Ρόδου**.
+
+Ευτυχώς, οι περισσότεροι σεισμοί γίνονται **κάτω από τη θάλασσα**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Το ηφαιστειακό τόξο του Αιγαίου
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-6.jpg" alt="" style="width: 600px; object-fit: fill">
+
+
+Ενεργά ηφαίστεια υπάρχουν στα **Μέθανα**, στη **Μήλο**, στη **Νίσυρο** και στη **Σαντορίνη**.
+
+> Το σημαντικότερο ελληνικό ηφαίστειο είναι της **Σαντορίνης**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Θερμομεταλλικές και ιαματικές πηγές
+
+Η ηφαιστειακή δράση συνδέεται στενά με τις **θερμομεταλλικές πηγές**.
+
+- Στην Ελλάδα υπάρχουν περίπου **750** θερμομεταλλικές πηγές
+- **80** έχουν αναγνωριστεί ως **ιαματικές**
+- Αιδηψός, Μέθανα, Λουτράκι, Αριδαία, Υπάτη
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Όλη η Ελλάδα σείεται το ίδιο;
+
+> [!warning] Μύθος
+> «Σεισμοί και ηφαίστεια υπάρχουν παντού στην Ευρώπη.»
+
+**ΟΧΙ!** Η Ρωσία βρίσκεται **μακριά από τα όρια των λιθοσφαιρικών πλακών** και είναι γεωλογικά **ανενεργή**.
+</div>
+
+<aside class="notes"><p>Στην Ελλάδα επίσης οι περιοχές δεν έχουν την ίδια σεισμικότητα (τόξο Ιονίου, Κρήτης, Ρόδου).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Παρακολουθούμε τους σεισμούς
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-4.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Σε αρκετές δεκάδες περιοχές υπάρχουν **σεισμολογικοί σταθμοί** με σεισμογράφους.
+
+> Η καταγραφή ενός σεισμού ονομάζεται **σεισμογράφημα**.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Συνεργάζομαι στην τάξη
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2611252143_27-9.png" alt="" style="width: 900px; object-fit: fill">
+
+
+Με τη βοήθεια του χάρτη, κύκλωσε όσες χώρες είναι **σεισμογενείς**:
+
+Πολωνία, Ρωσία, Ισλανδία, Σουηδία, Γερμανία, Ιταλία, Ιρλανδία, Ελλάδα, Κροατία, Τσεχία.
+</div>
+
+<aside class="notes"><p>Σεισμογενείς είναι η Ισλανδία, η Ιταλία, η Ελλάδα και η Κροατία (βλ. χάρτη 9.1). Συζήτηση: γιατί οι σεισμογενείς περιοχές συμπίπτουν με τα όρια των λιθοσφαιρικών πλακών; Στο εσωτερικό της Ευρώπης γίνονται ή όχι σεισμοί;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τεκτονικές πλάκες και ηφαίστεια
+
+<div class="yt-wrapper">
+<iframe src="https://www.youtube.com/embed/ryrXAGY1dmE?list=PLGZwBOz4au_DY-CrDKf3m7QDOH2xbQBRS" title="plate tectonics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Σαντορίνη: Η ιστορία του Ηφαιστείου
+
+<div class="yt-wrapper">
+<iframe src="https://www.youtube.com/embed/5uAfLAuIkJw" title="Σαντορίνη: Η ιστορία του Ηφαιστείου" frameborder="0"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/geography/Karteles2611252143_27/quiz/Kouiz2611252149_13.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#geography" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>

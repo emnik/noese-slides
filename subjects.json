@@ -1,7 +1,7 @@
 {
   "version": 1,
   "portal": 7,
-  "updated": "2026-12-31T16:23:43.188Z",
+  "updated": "2027-01-01T12:07:22.338Z",
   "subjects": [
     {
       "id": "biology",
@@ -9,6 +9,13 @@
       "lang": "el",
       "count": 2,
       "updated": "2026-12-31T16:23:43.188Z"
+    },
+    {
+      "id": "geography",
+      "name": "Γεωγραφία",
+      "lang": "el",
+      "count": 2,
+      "updated": "2027-01-01T12:07:22.338Z"
     },
     {
       "id": "physics",

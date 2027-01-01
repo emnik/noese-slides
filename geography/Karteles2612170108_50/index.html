@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Γιατί τον Ιούνιο έχουμε καλοκαίρι;</title>
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reset.css">
+    <link rel="stylesheet" href="../_noese/91aec55656/dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="NOESE/Attachments/css/dracula-custom.css" id="theme" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="../_noese/91aec55656/plugin/customcontrols/style.css">
+
+
+
+    <script defer src="../_noese/91aec55656/dist/fontawesome/all.min.js"></script>
+    <script defer src="../_noese/91aec55656/plugin/load-mathjax.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Γιατί τον Ιούνιο έχουμε καλοκαίρι;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-1.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Τον Ιούνιο στην Ελλάδα απολαμβάνουμε το καλοκαίρι, ενώ την ίδια στιγμή στην Αυστραλία έχουν **χειμώνα**.
+
+> Αν οι εποχές οφείλονταν στην απόσταση της Γης από τον Ήλιο, δεν θα έπρεπε όλος ο πλανήτης να έχει την ίδια εποχή ταυτόχρονα;
+</div>
+
+<aside class="notes"><p>Αφήστε τους μαθητές να παρατηρήσουν τη διπλή εικόνα και να διατυπώσουν ελεύθερα υποθέσεις πριν από την πρόβλεψη.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τι προκαλεί τις εποχές του έτους;
+
+Ποια είναι η πραγματική αιτία για την εναλλαγή των εποχών;
+
+- &shy;<!-- .element: class="fragment" data-fragment-index="1" -->Η μεταβολή της απόστασης ανάμεσα στη Γη και στον Ήλιο
+- &shy;<!-- .element: class="fragment" data-fragment-index="2" -->Η σταθερή κλίση του άξονα της Γης ($\\pm 23{,}5^\\circ$) κατά την περιφορά
+- &shy;<!-- .element: class="fragment" data-fragment-index="3" -->Η ταχύτητα περιστροφής της Γης γύρω από τον εαυτό της
+</div>
+
+<aside class="notes"><p>Οι μαθητές ψηφίζουν με σηκωμένο χέρι. Καταγράψτε τις προβλέψεις στον πίνακα χωρίς να δώσετε την απάντηση — επιστρέφουμε στη διαφάνεια 14.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η Γη στο Ηλιακό Σύστημα
+
+Η Γη είναι ο **3ος πλανήτης** από τον Ήλιο, ανάμεσα στην Αφροδίτη και τον Άρη.
+
+Περιφέρεται γύρω από τον Ήλιο με ταχύτητα σχεδόν **$107.000\\text{ km/h}$**, ολοκληρώνοντας μία περιφορά σε περίπου **$365$ ημέρες**.
+
+> [!important] Ούτε ο Ήλιος μένει ακίνητος: κινείται στον γαλαξία, παρασύροντας μαζί του όλους τους πλανήτες.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πόσο «τέλεια» σφαίρα είναι η Γη;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-2.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+- Ισημερινή ακτίνα: **$6.378\\text{ km}$** — Πολική ακτίνα: **$6.356\\text{ km}$**
+- Περίμετρος Ισημερινού: **$40.075\\text{ km}$** — Μεσημβρινού: **$40.007\\text{ km}$**
+
+Η Γη είναι ελαφρά **πεπλατυσμένη στους πόλους** και διογκωμένη στον Ισημερινό.
+</div>
+
+<aside class="notes"><p>Σύγκριση 6.378 − 6.356 = 22 km διαφορά ακτίνας. Προσοχή (Βιβλίο Εκπαιδευτικού): δεν συγκρίνουμε πρόχειρα όγκους πλανητών χωρίς τον κύβο της ακτίνας.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η 1η κίνηση: Περιστροφή γύρω από τον άξονα
+
+Η Γη δεν μένει ακίνητη στο διάστημα: περιστρέφεται αδιάκοπα γύρω από τον **άξονά** της.
+
+Κάθε στιγμή ο Ήλιος φωτίζει μόνο τη **μισή Γη** (ημέρα), ενώ η άλλη μισή μένει στη σκιά (νύχτα).
+
+> [!important] Στην **περιστροφή** της Γης οφείλεται η εναλλαγή ημέρας και νύχτας.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Παρατηρούμε την ημέρα και τη νύχτα
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-3.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+- Όταν στην Ελλάδα έχει μεσημέρι, στον Ειρηνικό Ωκεανό επικρατεί **νύχτα**.
+- Πείραμα τάξης: Φωτίζουμε την υδρόγειο σφαίρα με τον φακό και την περιστρέφουμε αργά.
+</div>
+
+<aside class="notes"><p>Εκτελέστε το Μέρος Α του πειράματος (1 λεπτό) και απαντήστε προφορικά στις ερωτήσεις της σελ. 33 (Ελλάδα, Ειρηνικός, Χαβάη – Αφρική).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Ο κεκλιμένος άξονας της Γης
+
+Ο άξονας περιστροφής της Γης **δεν είναι κάθετος** στο επίπεδο της τροχιάς της.
+
+Έχει κλίση **$\\pm 23{,}5^\\circ$** ($23^\\circ 27'$) ως προς την κατακόρυφο.
+
+> Η κλίση αυτή διατηρείται σταθερή προς το ίδιο σημείο καθώς η Γη περιφέρεται γύρω από τον Ήλιο.
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Γιατί αλλάζει η θερμοκρασία;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-12.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+> [!warning] Μύθος: «Το καλοκαίρι είμαστε πιο κοντά στον Ήλιο.»
+
+**ΟΧΙ!** Οι παράλληλες ακτίνες πέφτουν **πιο κάθετα** στο ένα ημισφαίριο (καλοκαίρι, συγκεντρωμένη ενέργεια) και **πιο πλάγια** στο άλλο (χειμώνας, απλωμένη ενέργεια).
+</div>
+
+<aside class="notes"><p>Εκτελέστε το Μέρος Β του πειράματος (3 λεπτά): μετακινήστε την υδρόγειο από τη μία πλευρά του φακού στην άλλη χωρίς να περιστρέψετε τη βάση.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Διαφορετική διάρκεια ημέρας και νύχτας
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-10.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Η κλίση του άξονα καθορίζει πόσο διαρκεί η **ΗΜΕΡΑ** (κίτρινο τόξο) και η **ΝΥΧΤΑ** (μπλε τόξο) σε κάθε ημισφαίριο:
+
+- **Σίδνεϊ (καλοκαίρι):** μεγαλύτερο τμήμα στον Ήλιο $\\rightarrow$ **μεγαλύτερη ημέρα**
+- **Σικάγο (χειμώνας):** μεγαλύτερο τμήμα στη σκιά $\\rightarrow$ **μικρότερη ημέρα**
+</div>
+
+<aside class="notes"><p>Δείξτε τους δύο κύκλους γεωγραφικού πλάτους στην εικόνα: καθώς η Γη περιστρέφεται, το Σίδνεϊ διανύει πολύ μεγαλύτερο κίτρινο τόξο (ΗΜΕΡΑ) απ’ ό,τι μπλε (ΝΥΧΤΑ), ενώ στο Σικάγο συμβαίνει το αντίθετο.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Γιατί τα ονομάζουμε «ηλιοστάσια»;
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-16.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Η λέξη **ηλιοστάσιο** (*Ήλιος + στάση*) περιγράφει τη φαινομενική «στάση» του Ήλιου στο ακραίο ύψος του:
+
+- **Θερινό (21 Ιουνίου):** ο Ήλιος φτάνει στο **ψηλότερο** σημείο του ουρανού και «σταματά» να ανεβαίνει
+- **Χειμερινό (21 Δεκεμβρίου):** ο Ήλιος φτάνει στο **χαμηλότερο** σημείο και «σταματά» να κατεβαίνει
+</div>
+
+<aside class="notes"><p>Εξηγήστε στους μαθητές ότι γύρω από αυτές τις 2 ημέρες το ύψος του Ήλιου το μεσημέρι φαίνεται να «μένει στάσιμο» πριν αλλάξει πορεία στον ουρανό.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Οι ισημερίες και οι τέσσερις εποχές
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-15.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+Στις **ισημερίες** η μέρα είναι ίση με τη νύχτα (άνοιξη και φθινόπωρο):
+
+- **21 Μαρτίου:** Εαρινή (Β. Ημισφ.) / Φθινοπωρινή (Ν. Ημισφ.)
+- **23 Σεπτεμβρίου:** Φθινοπωρινή (Β. Ημισφ.) / Εαρινή (Ν. Ημισφ.)
+</div>
+
+<aside class="notes"><p>Δείξτε τις τέσσερις θέσεις της τροχιάς: αριστερά/δεξιά τα ηλιοστάσια (καλοκαίρι–χειμώνας) και πάνω/κάτω τις ισημερίες (άνοιξη–φθινόπωρο), πάντα αντίθετες στα δύο ημισφαίρια.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τα Ηλιοστάσια και οι Πόλοι
+
+<img src="Ekpaideftiko-yliko/05-Karteles-didaskalias/attachments/Karteles2612170108_50-14.jpg" alt="" style="width: 900px; object-fit: fill">
+
+
+- **Θερινό ηλιοστάσιο ($21$ Ιουνίου, Β. Ημισφ.):** $24\\text{ h}$ μέρα στον Β. Πόλο
+- **Χειμερινό ηλιοστάσιο ($21$ Δεκεμβρίου, Β. Ημισφ.):** $24\\text{ h}$ νύχτα στον Β. Πόλο
+</div>
+
+<aside class="notes"><p>Δείξτε στον πίνακα πώς το μεγαλύτερο μέρος του βόρειου ημισφαιρίου εκτίθεται στον Ήλιο στο θερινό ηλιοστάσιο (αριστερά) και σκιάζεται στο χειμερινό ηλιοστάσιο (δεξιά).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Η αληθινή τροχιά στο διάστημα
+
+<div class="yt-wrapper" style="width: 50%;">
+<iframe src="https://www.youtube.com/embed/x66X3UOHeN0" title="Η Κίνηση του συστήματος Ήλιου - Γης - Σελήνης." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+
+Ο Ήλιος κινείται με **$\\sim 200\\text{ km/s}$** γύρω από το κέντρο του γαλαξία μας (και $19{,}5\\text{ km/s}$ ως προς τα γειτονικά άστρα).
+
+Επειδή η Γη περιφέρεται γύρω από έναν Ήλιο που ταξιδεύει, η τελική της κίνηση στο διάστημα είναι **ελικοειδής** (σαν ελατήριο).
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Επιστροφή στο έναυσμα
+
+Τι προκαλεί τελικά τις εποχές; **Η κλίση του άξονα ($\\pm 23{,}5^\\circ$) κατά την περιφορά!**
+
+- Τον Ιούνιο το βόρειο ημισφαίριο γέρνει προς τον Ήλιο (πιο κάθετες ακτίνες $\\rightarrow$ **καλοκαίρι**).
+- Ταυτόχρονα το νότιο ημισφαίριο γέρνει μακριά (πιο πλάγιες ακτίνες $\\rightarrow$ **χειμώνας**).
+</div>
+
+<aside class="notes"><p>Επιβεβαιώστε τις προβλέψεις της διαφάνειας 2 που είχαν καταγραφεί στον πίνακα.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Πρακτική εφαρμογή: Αγώνες γύρω από τη Γη
+
+Πόσο χρόνο χρειάζεται ο γύρος της Γης στον Ισημερινό ($40.075\\text{ km}$);
+
+- **Αθλητής βάδην ($10\\text{ km/h}$):** $4.007{,}5$ ώρες ($\\approx 167$ ημέρες ασταμάτητα)
+- **Formula 1 ($300\\text{ km/h}$):** $\\approx 133{,}6$ ώρες ($\\approx 5{,}5$ ημέρες)
+
+> Στον μεσημβρινό ($40.007\\text{ km}$), το Formula 1 τερματίζει λίγο **νωρίτερα**!
+</div>
+
+<aside class="notes"><p>Δραστηριότητα σελ. 32. Συζητήστε με τους μαθητές τη διαφορά των 68 km ανάμεσα στον Ισημερινό και στον μεσημβρινό (~13,6 λεπτά διαφορά).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Εφαρμογή στον ουρανό: Διάβαση Αφροδίτης
+
+Η σειρά των πλανητών καθορίζει ποιοι περνούν **ανάμεσα** στη Γη και τον Ήλιο (διάβαση).
+
+- Από τη Γη μπορούμε να δούμε διάβαση του **Ερμή** και της **Αφροδίτης**.
+- Γιατί δεν βλέπουμε ποτέ διάβαση του **Άρη**; Επειδή κινείται **πιο μακριά** από τον Ήλιο απ’ ό,τι η Γη.
+</div>
+
+<aside class="notes"><p>Συνδέεται με το προτεινόμενο θέμα PISA «Η διάβαση της Αφροδίτης» (Οδηγίες ΙΕΠ 2026–2027).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" template="" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1200px; width: 1920px; min-height: 1200px; display: flex; flex-direction: column; align-items: center; justify-content: center" absolute="true">
+
+## Τέλος!
+#### Ας ελέγξουμε τι μάθαμε με ένα κουίζ!
+[Quizdy](https://vicajilau.github.io/quizdy/?data=https://emnik.github.io/noese-slides/geography/Karteles2612170108_50/quiz/Kouiz2612170109_13.quiz)
+</div>
+
+<aside class="notes"></aside></script></section></div>
+    </div>
+
+    <script src="../_noese/91aec55656/dist/reveal.js"></script>
+    <script src="../_noese/91aec55656/plugin/notes/notes.js"></script>
+    <script src="../_noese/91aec55656/plugin/markdown/markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/obsidian-markdown.js"></script>
+    <script src="../_noese/91aec55656/plugin/highlight/highlight.js"></script>
+
+    <script src="../_noese/91aec55656/plugin/zoom/zoom.js"></script>
+    <script src="../_noese/91aec55656/plugin/math/math.js"></script>
+    <script src="../_noese/91aec55656/plugin/mermaid/mermaid.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/chart.umd.js"></script>
+    <script src="../_noese/91aec55656/plugin/chart/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/menu/menu.js"></script>
+    <script src="../_noese/91aec55656/plugin/customcontrols/plugin.js"></script>
+    <script src="../_noese/91aec55656/plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+    <script src="NOESE/Attachments/js/youtube-lite.js"></script>
+    <script src="NOESE/Attachments/js/rotate-overlay.js"></script>
+    <script src="NOESE/Attachments/js/image-zoom.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.MathJax3,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                ElapsedTimeBar
+            ],
+            allottedTime: "20m",
+
+            mathjax3: {
+                mathjax: '../_noese/91aec55656/plugin/math/mathjax/tex-chtml.js',
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":true,"center":true,"transition":"convex","transitionSpeed":"normal","width":1920,"height":1200,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+<style>.noese-home{position:fixed;left:76px;bottom:30px;z-index:30;display:flex;font-size:24px;line-height:1;color:var(--r-link-color,#ff79c6);opacity:.85;transition:opacity .2s,transform .2s}.noese-home:hover,.noese-home:focus-visible{opacity:1;transform:scale(1.15);outline:none}.noese-home svg{width:1.15em;height:1.15em}body.print-pdf .noese-home{display:none}</style>
+<a class="noese-home" href="../../#geography" aria-label="Αρχική σελίδα" title="Αρχική σελίδα"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h4.5v-6h4v6h4.5V10"/></svg></a>
+</body>
+</html>
